@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Tugas PBP2",
+    "slug": "tugas-pbp2",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.anonymous.tugaspbp2"
+    },
+    "ios": {
+      "bundleIdentifier": "com.anonymous.tugaspbp2"
+    }
+  }
+}
